@@ -1,74 +1,170 @@
+html
 <!DOCTYPE html>
 <html lang="no">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personvernerklæring - Hverdagsvenn</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 750px;
-            margin: 0 auto;
-            padding: 25px 20px;
-            background-color: #f9f9f9;
-        }
-        .container {
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
-        }
-        h1 { font-size: 1.6em; color: #111; margin-top: 0; }
-        h2 { font-size: 1.2em; color: #222; margin-top: 1.5em; }
-        hr { border: 0; border-top: 1px solid #eee; margin: 35px 0; }
-        .date { color: #666; font-size: 0.9em; margin-bottom: 20px; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personvernerklæring – Hverdagsvenn</title>
+  <style>
+    :root {
+      --bg: #f6f8f6;
+      --card: #ffffff;
+      --text: #1f2923;
+      --muted: #526058;
+      --accent: #3d6b52;
+      --border: #dce4df;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-top: 0;
+      color: var(--accent);
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 28px;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Personvernerklæring for Hverdagsvenn</h1>
-        <p class="date">Sist oppdatert: 9. desember 2026</p>
+  <main class="container">
+    <h1>Personvernerklæring for Hverdagsvenn</h1>
+    <p class="meta">Sist oppdatert: 25. desember 2026 &bull; Utviklet av Apps by Kine</p>
 
-        <p>Denne personvernerklæringen gjelder for mobilapplikasjonen <strong>Hverdagsvenn</strong>, utviklet av <strong>Apps by Kine</strong>.</p>
+    <p>
+      Denne personvernerklæringen gjelder for mobilapplikasjonen <strong>Hverdagsvenn</strong>,
+      utviklet av <strong>Apps by Kine</strong>. Appen er laget for å være rolig, privat og fri for reklame og sporing.
+    </p>
 
-        <h2>1. Innsamling og bruk av data</h2>
-        <p>Hverdagsvenn samler <strong>ikke</strong> inn, lagrer eller overfører noen personopplysninger, brukerdata eller enhetsinformasjon til eksterne servere. Appen fungerer uten internettilkobling og inneholder ingen verktøy for sporing, analyse eller annonsering.</p>
+    <h2>1. Lokal bruk uten konto</h2>
+    <p>
+      Du kan bruke Hverdagsvenn helt uten å opprette konto eller logge inn. Når du bruker appen uten innlogging,
+      lagres alle oppgaver, rutiner, energilogger og notater utelukkende lokalt på din egen enhet.
+      Utvikleren har ingen tilgang til disse dataene.
+    </p>
 
-        <h2>2. Lokal lagring</h2>
-        <p>All informasjon og eventuelle innstillinger du oppretter i appen, lagres utelukkende lokalt på din egen enhet. Utvikleren har ingen tilgang til disse dataene. Dersom du sletter appen eller tømmer appdata på enheten din, slettes denne informasjonen permanent.</p>
+    <h2>2. Valgfri Google-innlogging og skysynkronisering</h2>
+    <p>
+      Dersom du selv velger å logge inn med Google-kontoen din under <em>Innstillinger &rarr; Skysynkronisering</em>,
+      behandler appen følgende opplysninger for å ta sikkerhetskopi og synkronisere oppsettet ditt mellom enheter:
+    </p>
+    <ul>
+      <li><strong>Kontoinformasjon:</strong> E-postadresse og unik bruker-ID (UID) fra Google-kontoen din.</li>
+      <li><strong>Appdata:</strong> Oppgaver, delsteg, rutiner, «Tøm hodet»-notater, energinivåer og jevnlige gjøremål som du selv har lagt inn i appen.</li>
+    </ul>
 
-        <h2>3. Deling med tredjeparter</h2>
-        <p>Siden appen ikke samler inn noen data, deles ingen opplysninger med tredjeparter.</p>
+    <h2>3. Lagring og sikkerhet (EU/EØS)</h2>
+    <p>
+      Skysynkronisering leveres via Google Firebase (Firebase Authentication og Cloud Firestore).
+      All data overføres kryptert (HTTPS/TLS) og lagres kryptert på servere innenfor EU/EØS (<code>europe-north2</code>, Stockholm).
+      Tilgangen er strengt begrenset slik at kun din innloggede konto kan lese, endre eller slette dine data.
+    </p>
 
-        <h2>4. Endringer</h2>
-        <p>Eventuelle fremtidige endringer i denne personvernerklæringen vil bli publisert på denne siden.</p>
+    <h2>4. Sletting av konto og skydata</h2>
+    <p>
+      Du har full kontroll over dine egne opplysninger og kan slette dem når som helst:
+    </p>
+    <ul>
+      <li><strong>Direkte i appen:</strong> Gå til <em>Innstillinger &rarr; Skysynkronisering</em> og trykk på <strong>«Slett konto og skydata»</strong>. Dette sletter umiddelbart både Google-tilkoblingen og alle lagrede skydata.</li>
+      <li><strong>Via e-post:</strong> Har du avinstallert appen og ønsker at konto og skydata slettes, kan du sende en henvendelse til <a href="mailto:kineelfendal@gmail.com">kineelfendal@gmail.com</a> fra den aktuelle e-postadressen, så slettes alt innen 7 dager.</li>
+    </ul>
 
-        <h2>5. Kontakt</h2>
-        <p>Har du spørsmål om personvern i Hverdagsvenn, kan du ta kontakt på: <a href="mailto:kineelfendal@gmail.com">kineelfendal@gmail.com</a></p>
+    <h2>5. Deling med tredjeparter og sporing</h2>
+    <p>
+      Hverdagsvenn inneholder <strong>ingen</strong> reklame, analyseverktøy eller sporingsteknologi.
+      Vi selger eller deler aldri personopplysninger med tredjeparter utover nødvendig teknisk drift hos Google Firebase.
+    </p>
 
-        <hr>
+    <h2>6. Kontakt</h2>
+    <p>
+      Har du spørsmål om personvern eller dine data i Hverdagsvenn, ta kontakt på:
+      <a href="mailto:kineelfendal@gmail.com">kineelfendal@gmail.com</a>
+    </p>
 
-        <h1>Privacy Policy for Hverdagsvenn</h1>
-        <p class="date">Last updated: December 9, 2026</p>
+    <hr />
 
-        <p>This privacy policy applies to the mobile application <strong>Hverdagsvenn</strong>, developed by <strong>Apps by Kine</strong>.</p>
+    <h1>Privacy Policy for Hverdagsvenn</h1>
+    <p class="meta">Last updated: December 25, 2026 &bull; Developed by Apps by Kine</p>
 
-        <h2>1. Data Collection and Use</h2>
-        <p>Hverdagsvenn does <strong>not</strong> collect, store, or transmit any personal information, user data, or device information to external servers. The app operates offline and contains no tracking, analytics, or advertising tools.</p>
+    <p>
+      This privacy policy applies to the mobile application <strong>Hverdagsvenn</strong>,
+      developed by <strong>Apps by Kine</strong>. The app is designed to be calm, private, and free from ads and tracking.
+    </p>
 
-        <h2>2. Local Storage</h2>
-        <p>All information and settings you create within the app are stored exclusively locally on your own device. The developer has no access to this data. If you uninstall the app or clear its data on your device, this information is permanently deleted.</p>
+    <h2>1. Offline Use Without an Account</h2>
+    <p>
+      You can use Hverdagsvenn without signing in. When used without an account, all tasks, routines,
+      energy logs, and notes are stored exclusively locally on your device, and the developer has no access to them.
+    </p>
 
-        <h2>3. Third-Party Sharing</h2>
-        <p>Since the app does not collect any data, no information is shared with third parties.</p>
+    <h2>2. Optional Google Sign-In and Cloud Sync</h2>
+    <p>
+      If you choose to sign in with your Google account under <em>Settings &rarr; Cloud Sync</em>,
+      the app processes the following information to back up and sync your setup across devices:
+    </p>
+    <ul>
+      <li><strong>Account information:</strong> Email address and unique user ID (UID) from your Google account.</li>
+      <li><strong>User content:</strong> Tasks, micro-steps, routines, brain dump notes, energy logs, and recurring items you create in the app.</li>
+    </ul>
 
-        <h2>4. Changes</h2>
-        <p>Any future changes to this privacy policy will be published on this page.</p>
+    <h2>3. Storage and Security (EU/EEA)</h2>
+    <p>
+      Cloud sync is powered by Google Firebase (Firebase Authentication and Cloud Firestore).
+      All data is transmitted encrypted (HTTPS/TLS) and stored encrypted on servers located within the EU/EEA (<code>europe-north2</code>, Stockholm).
+      Security rules ensure that only your authenticated account can read, modify, or delete your data.
+    </p>
 
-        <h2>5. Contact</h2>
-        <p>If you have any questions regarding privacy in Hverdagsvenn, please contact: <a href="mailto:kineelfendal@gmail.com">kineelfendal@gmail.com</a></p>
-    </div>
+    <h2>4. Deleting Your Account and Cloud Data</h2>
+    <p>
+      You can delete your account and all synced cloud data at any time:
+    </p>
+    <ul>
+      <li><strong>In the app:</strong> Open <em>Settings &rarr; Cloud Sync</em> and tap <strong>"Delete account and cloud data"</strong> to permanently delete your cloud backup and authentication record.</li>
+      <li><strong>By email:</strong> If you have uninstalled the app, contact <a href="mailto:kineelfendal@gmail.com">kineelfendal@gmail.com</a> from your registered email address to request permanent deletion within 7 days.</li>
+    </ul>
+
+    <h2>5. Third-Party Sharing and Tracking</h2>
+    <p>
+      Hverdagsvenn contains <strong>no</strong> ads, analytics, or tracking SDKs. Your data is never sold or shared with third parties beyond Google Firebase infrastructure required to provide cloud sync.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have questions regarding privacy in Hverdagsvenn, contact:
+      <a href="mailto:kineelfendal@gmail.com">kineelfendal@gmail.com</a>
+    </p>
+  </main>
 </body>
 </html>
+Vær forsiktig når du bruker koden
